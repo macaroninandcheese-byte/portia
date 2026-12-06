@@ -159,7 +159,7 @@
     document.getElementById('dialogue-box').textContent = "Thinking...";
     chatHistory.push({ role: "user", parts: [{ text }] });
     if (chatHistory.length > 12) chatHistory = chatHistory.slice(-12);
-    const endpoint = "https://googleapis.com" + encodeURIComponent(apiKey);
+       const endpoint = "https://googleapis.com" + encodeURIComponent(apiKey);
     try {
       const res = await fetch(endpoint, {
         method: "POST", headers: { "Content-Type": "application/json" },
